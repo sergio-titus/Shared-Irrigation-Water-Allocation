@@ -5,10 +5,6 @@ type: software
 authors:
   - family-names: "Aglin"
     given-names: "Koffi Titus Sergio"
-  - family-names: "Muchiri"
-    given-names: "Anthony K."
-  - family-names: "Nkundineza"
-    given-names: "Celestin"
 version: 1.0.0
 date-released: 2026-09-11
 license: MIT
