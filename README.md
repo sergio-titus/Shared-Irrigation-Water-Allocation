@@ -4,13 +4,12 @@ This repository accompanies the manuscript *Comparative Evaluation of Shared Irr
 
 ## Shared irrigation system
 
-![Shared irrigation system](figures/overview_selected.png)
 
 Four equal-area maize fields with staggered planting dates share a seasonal water budget and a daily allocation capacity. The common irrigation request is the smaller of root-zone depletion and 25 mm, conditional on an active crop and the depletion threshold being reached. The shared daily limit is 40 mm. Unused water remains in the seasonal budget. The seasonal budget is the selected fraction (40%, 60% or 100%) of historical median combined reference irrigation, calculated from development years only.
 
 The three principal controllers are Equal (redistribute unused shares among eligible fields), Priority (serve fields in descending normalized depletion order) and PPO (select the fraction of each eligible request). The selected thresholds are 0.50 for Cotonou, 0.40/0.35/0.25/0.55 across growth stages for Niamey and 0.60 for Tunis. 
 
-![PPO allocation framework]
+## PPO allocation framework
 
 The policy uses 34 observations (28 field features, three resource/time features and three climate indicators). The four Gaussian outputs are clipped to [-1,1], mapped to request fractions by (a+1)/2 and multiplied by the requests. If their sum exceeds available water, the proposed depths are scaled proportionally. Daily reward penalizes crop-water stress; terminal reward combines aggregate yield retention, Jain fairness and squared field-level yield loss. Equations, normalization and numerical settings are specified in the manuscript and frozen scripts.
 
@@ -34,7 +33,7 @@ Mean aggregate yield retention (%):
 
 
 
-![Climate-specific results]
+## Climate-specific results
 
 The climate and irrigation-request mechanism explain much of the variation. PPO training did not provide a consistent agronomic advantage in this homogeneous, request-conditioned system. Statistical tests are exploratory; no equivalence is established. Supporting results include alternative depletion thresholds, reference irrigation sensitivity, initialization and constant-fraction controls, and a restricted perfect-foresight search.
 
