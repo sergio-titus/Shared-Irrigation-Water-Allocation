@@ -1,0 +1,50 @@
+Check,Passed,Detail
+Frozen source multiclimate_optimization_core.py,True,
+Frozen source revised_ppo_environment.py,True,
+Frozen source historical_water_budget.py,True,
+Frozen source run_ppo_action_space_pilot.py,True,
+Frozen source run_ppo_targeted_improvements.py,True,
+Frozen source run_ppo_temporal_validation.py,True,
+Frozen source train_final_revised_ppo.py,True,
+Checkpoint R4_seed1103_8192.zip,True,
+Checkpoint R4_seed2207_8192.zip,True,
+Checkpoint R4_seed3319_8192.zip,True,
+Checkpoint R4_seed4421_8192.zip,True,
+Checkpoint R4_seed5527_8192.zip,True,
+Checkpoint R4_seed6637_8192.zip,True,
+Checkpoint R4_seed7741_8192.zip,True,
+Checkpoint R4_seed8849_8192.zip,True,
+Checkpoint R4_seed9967_8192.zip,True,
+Checkpoint R4_seed11071_8192.zip,True,
+Training manifest,True,
+Validation ranking,True,
+Final reference,True,
+Final field references,True,
+Operational episode file,True,
+Final evaluation source,True,
+Offline evaluation source,True,
+Operational episode keys,True,
+Offline episode keys,True,
+Historical reference grid,True,
+Final reference grid,True,
+Historical budgets,True,max abs difference 2.27e-13
+Field irrigation accounting,True,max abs difference 9.09e-13
+Field yield aggregation,True,max abs difference 2.13e-14
+Yield retention,True,max abs difference 4.26e-14
+Worst-field retention,True,max abs difference 0
+Budget utilization,True,max abs difference 4.26e-14
+Realized reference irrigation fraction,True,max abs difference 2.84e-14
+Nonnegative and within seasonal budget,True,
+Rainfed zero irrigation,True,
+Reference yield joined,True,max abs difference 0
+Reference irrigation joined,True,max abs difference 0
+F1 retention,True,max abs difference 5.68e-14
+F2 retention,True,max abs difference 5.68e-14
+F3 retention,True,max abs difference 4.26e-14
+F4 retention,True,max abs difference 5.68e-14
+Jain index,True,max abs difference 6.66e-16
+Squared yield loss,True,max abs difference 2.22e-16
+Irrigation water productivity,True,max abs difference 1.78e-15
+Operational macro summaries,True,max abs difference 2.27e-13
+All evaluated metrics finite,True,
+Offline equal-weight inclusion,True,search evaluations 2037
